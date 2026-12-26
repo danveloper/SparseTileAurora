@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sparse-tile-aurora"
+version = "0.1.0"
+description = "2.501 B/param Block-Sparse Leverage-Uniform Spectral Optimizer for NVIDIA Blackwell (PyTorch/Triton) and Apple Silicon (MLX)"
+readme = "README.md"
+license = {text = "WTFPL"}
+authors = [{name = "Daniel Woods", email = "daniel.p.woods@gmail.com"}]
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.26.0"]
+
+[project.optional-dependencies]
+blackwell = ["torch>=2.8.0", "triton>=3.2.0"]
+mlx = ["mlx>=0.25.0"]
+dev = ["pytest>=8.0"]
+
+[project.urls]
+Homepage = "https://github.com/danveloper/SparseTileAurora"
+Repository = "https://github.com/danveloper/SparseTileAurora"
+
+[tool.setuptools.packages.find]
+include = ["sparse_tile_aurora*"]
